@@ -1,0 +1,25 @@
+{
+  "name": "source-to-minimap",
+  "version": "1.0.0",
+  "description": "Transform source code into a themed minimap",
+  "main": "transform.ts",
+  "type": "module",
+  "scripts": {
+    "start": "node transform.ts",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.27.0",
+  "dependencies": {
+    "meow": "^14.1.0",
+    "shiki": "^4.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "oxfmt": "^0.41.0"
+  }
+}
