@@ -5,8 +5,7 @@
  Uses [Shiki 式](https://shiki.style/) syntax highlighter for tokenization and
  [🐈 meow](https://github.com/sindresorhus/meow) for arg parsing 
 
-
-```
+```sh
 Usage
   $ src2map <file> [options]
 
@@ -23,4 +22,4 @@ Usage
 
 Here's the minimap of this module's `transform.ts`
 
-![](output.svg)
+![Minimap of the transform ts](output.svg)
