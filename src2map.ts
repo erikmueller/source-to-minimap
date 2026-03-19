@@ -24,10 +24,12 @@ const cli = meow(
       outFile: {
         type: "string",
         shortFlag: "o",
+        default: "output.svg",
       },
       theme: {
         type: "string",
         shortFlag: "t",
+        default: "dark-plus",
       },
       lang: {
         type: "string",
