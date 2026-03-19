@@ -4,6 +4,9 @@
   "description": "Transform source code into a themed minimap",
   "main": "transform.ts",
   "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "start": "node transform.ts",
     "fmt": "oxfmt",
@@ -19,7 +22,7 @@
     "shiki": "^4.0.2"
   },
   "devDependencies": {
-    "@types/node": "^25.5.0",
-    "oxfmt": "^0.41.0"
+    "@types/node": "24",
+    "oxfmt": "0.41.0"
   }
 }
